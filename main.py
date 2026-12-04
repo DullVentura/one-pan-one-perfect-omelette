@@ -5,7 +5,9 @@ Deterministic, standard library only, no network, no clock, no randomness.
 
 v1 (5 Des 2026): Gruyere + ham base, Parmesan-crust + cloud-lift variations —
 won the Local Rubric Duel 3/3 vs a strong baseline (R2 75-36, R3 90-41) and
-3/3 vs candidates B and C on the judge brief's five criteria.
+3/3 vs candidates B and C on the judge brief's five criteria (see duel.py).
+The 1 tbsp water is deliberate: it turns to steam in the pan and lifts the
+eggs, which is what keeps the omelette fluffy without milk or cream.
 """
 import os
 
